@@ -4,7 +4,13 @@
     box-sizing: border-box; 
 }
 
+body{
+    width: 100%;
+    min-height: 100vh;
+}
+
 /* Light Ray Web Development H&F color change below */
+
 .light-ray-web-development-1 {
     width: 100%;
     height: 100%;
@@ -25,14 +31,18 @@
 
     & > li {
         text-decoration: none;
-        color: white;
+        color: rgb(184, 181, 181);
     }
 
     & a {
-        color: white;
+        color: rgb(184, 181, 181);
         text-decoration: none;
         font-size: x-large;
     }
+}
+
+.light-ray-web-development-ul-container li a:hover {
+    color: rgb(255, 255, 255);
 }
 
 .light-ray-web-development-1a {
@@ -46,6 +56,16 @@
 }
 
 .light-ray-web-development-hero {
+    width: 100%;
+    height: 100%;
+    background: blue;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem; 
+    padding: 12px;
+}
+
+.light-ray-web-development-hero-a {
     width: 100%;
     height: 100%;
     background: blue;
@@ -90,9 +110,113 @@ p {
 
 /* Light Ray Web Development Footer  */
 
+.light-ray-web-development-1f {
+    width: 100%;
+    padding: 30px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
 .light-ray-web-development-copyright-container {
     width: 100%;
-    height: 100%;
     text-align: center;
     color: white;
+    margin: 0;
 }
+
+.light-ray-web-development-nav-footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 9px;
+}
+
+.light-ray-web-development-nav-footer ul {
+    padding: 0;
+    margin: 0;
+}
+
+.light-ray-web-development-footer-title {
+    color: white;
+    font-size: x-large;
+    margin-bottom: 8px;
+}
+
+li {
+    color: rgb(225, 224, 224);
+    list-style: none;
+}
+
+li a {
+    font-size: smaller;
+    color: rgb(184, 181, 181);
+    text-decoration: none;
+}
+
+li a:hover {
+    color: rgb(255, 255, 255);
+}
+
+/* Mobile Version */
+
+@media only screen and (max-width: 768px) {
+    .light-ray-web-development-hero {
+    width: 100%;
+    height: 100%;
+    background: blue;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem; 
+    padding: 12px;
+}
+
+.light-ray-web-development-hero-a {
+    width: 100%;
+    height: 100%;
+    background: blue;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1.5rem; 
+    padding: 12px;
+    justify-items: center;  /* Centers each grid item horizontally inside its column */
+    align-content: center;  /* Centers rows vertically (if container has a set height) */
+    text-align: center;
+}
+
+.light-ray-web-development-card {
+    width: 85%;
+    background: white;
+    border: 1px solid grey;
+    padding: 24px;
+    border-radius: 6px;
+}
+
+.light-ray-web-development-card-img-container {
+    width: 100%;
+    height: auto;
+
+    & > img {
+        width: 100%;
+        border-radius: 8px;
+    }
+}
+
+h2 {
+    color: rgb(17, 17, 17);
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+p {
+    width: 100%;
+    text-align: justify;
+    font-size: large;
+    margin-top: 22px;
+    color: rgb(4, 4, 4);
+}
+}
+
